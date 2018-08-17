@@ -12,13 +12,13 @@ of the group.
 To generate a key pair Alice chooses a random private key
 *sk* from the field and hashes it using SHA-512 to get an extended-private-key: 
 
-`(1) h=SHA-512( *sk* ) = h[0],h[1],...,h[63] = s'||prefix `
+`(1) h=SHA-512(sk) = h[0],h[1],...,h[63] = s'||prefix `
 
 where:
 
 `(2) prefix = h[32],h[33],...h[63] `
 
-`(3) *x'* = h[0],h[1],...h[31]`  = b<sub>*255*</sub>b<sub>*254*</sub>...b<sub>*2*</sub>b<sub>*1*</sub>b<sub>*0*</sub>
+`(3) x' = h[0],h[1],...h[31]`  = b<sub>*255*</sub>b<sub>*254*</sub>...b<sub>*2*</sub>b<sub>*1*</sub>b<sub>*0*</sub>
 
 the private key *x* will be *x'* with b<sub>*255*</sub> = 0, b<sub>*254*</sub> = 1 and b<sub>*2*</sub>=b<sub>*1*</sub>=b<sub>*0*</sub>=0. The corresponding Public key *A* will be *A* = xB where B is the generator point.  
 
