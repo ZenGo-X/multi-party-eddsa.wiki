@@ -36,7 +36,7 @@ and outputs *sig* = (*s*, *R*)
 
 Finally to validate a signature *sig* over a message M using a public key *A* we check equality: 
 
-`(6) 8*s*B  ?=? s*R* + s*k* *A*`
+`(6) 8sB  ?=? 8sR + 8skA`
 
 
 
