@@ -24,13 +24,13 @@ the private key *x* will be *x'* with b<sub>*255*</sub> = 0, b<sub>*254*</sub> =
 
 To sign on a message M Alice uses the prefix to compute an element *r*: 
 
-`(4) *r* = SHA-512(h[32],h[33],...,h[63] || M)`
+`(4) r = SHA-512(h[32],h[33],...,h[63] || M)`
 
 with a corresponding point *R* = r mod*q* B.
 
-using `*k* = SHA-512(R || A || M) `Alice computes:
+using `k = SHA-512(R || A || M) `Alice computes:
 
-`(5) *s* = *r* + *k* *x*`
+`(5) s = r + kx`
 
 and outputs *sig* = (*s*, *R*)
 
