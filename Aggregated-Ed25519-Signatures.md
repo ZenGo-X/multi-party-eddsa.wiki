@@ -12,7 +12,7 @@ of the group.
 To generate a key pair Alice chooses a random private key
 *sk* from the field and hashes it using SHA-512 to get an extended-private-key: 
 
-`(1) h=SHA-512(sk) = h[0],h[1],...,h[63] = s'||prefix `
+`(1) h=SHA-512(sk) = h[0],h[1],...,h[63] = x'||prefix `
 
 where:
 
