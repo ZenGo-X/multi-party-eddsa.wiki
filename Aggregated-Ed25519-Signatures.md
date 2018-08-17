@@ -5,8 +5,8 @@ Simple Ed25519 Signature
 
 We first start by presenting Ed25519 signature algorithm from *[RFC8032](https://tools.ietf.org/html/rfc8032)*  :  
 
-The public parameters are (𝔾, *q*, *G*) where 𝔾 is a group defined by
-elliptic curve, *q* is the order of the groups and *G* is the generator
+The public parameters are (𝔾, *q*, *B*) where 𝔾 is a group defined by
+elliptic curve, *q* is the order of the group and *B* is the generator
 of the group. 
 
 To generate a key pair Alice chooses a private key
