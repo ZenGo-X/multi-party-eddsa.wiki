@@ -61,7 +61,11 @@ signer signature: (𝔾, *q*, *G*).
 
 **Signing:** Signing is an interactive three round protocol: 
  
-*Round 1:* This is a commitment round. Party *i* computes *r*<sub>*i*</sub> according to equation (4) and point *R*<sub>*i*</sub> = r<sub>*i*</sub> mod*q* B.Let
+*Round 1:* This is a commitment round. Party *i* computes *r*<sub>*i*</sub> using: 
+
+`(7) r = SHA-512(h[32],h[33],...,h[63] || M || z)`
+
+For `z` a random number with 256 bits <sup>1</sup>. and point *R*<sub>*i*</sub> = r<sub>*i*</sub> mod*q* B.Let
 *t*<sub>*i*</sub> ← *H*<sub>2</sub>(*R*<sub>*i*</sub>). Send
 *t*<sub>*i*</sub> to all other signers corresponding to
 *A*<sub>1</sub>, ..., *A*<sub>*n*</sub> and wait to receive
@@ -95,3 +99,6 @@ signers *j* ≠ *i*.
     (*R̂*, *s*) as the final signature
 
 Validation is the same as in simple Ed25519 (eq. 6). 
+
+
+<sup>1</sup> Taking equation 4 per the RFC will not work in this case. We would like to thank @evq for pointing this issue and suggested a fix. 
