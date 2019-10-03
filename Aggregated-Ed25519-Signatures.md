@@ -65,7 +65,9 @@ signer signature: (𝔾, *q*, *G*).
 
 `(7) r = SHA-512(h[32],h[33],...,h[63] || M || z)`
 
-For `z` a random number with 256 bits <sup>1</sup>. and point *R*<sub>*i*</sub> = r<sub>*i*</sub> mod*q* B.Let
+For `z` a random number with 256 bits <sup>1</sup>. and point *R*<sub>*i*</sub> = r<sub>*i*</sub> mod*q* B.
+
+Let
 *t*<sub>*i*</sub> ← *H*<sub>2</sub>(*R*<sub>*i*</sub>). Send
 *t*<sub>*i*</sub> to all other signers corresponding to
 *A*<sub>1</sub>, ..., *A*<sub>*n*</sub> and wait to receive
